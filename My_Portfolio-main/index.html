@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sugansingh Kumaran K S — AI/ML Developer</title>
+<meta name="description" content="Portfolio of Sugansingh Kumaran K S, an AI &amp; Data Science graduate and AI/ML developer skilled in Python, TensorFlow and MLOps.">
+<meta name="keywords" content="Sugansingh Kumaran, AI/ML Developer, Python, TensorFlow, MLOps, Data Science, Chennai">
+<meta name="author" content="Sugansingh Kumaran K S">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sugansingh Kumaran K S — AI/ML Developer">
+<meta property="og:description" content="Python, TensorFlow and MLOps — building intelligent, data-driven solutions.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-node"></span>
+    <span class="loader-node"></span>
+    <span class="loader-node"></span>
+  </div>
+  <p class="loader-text">Loading Portfolio</p>
+</div>
+
+<!-- ===================== CUSTOM CURSOR / SCROLL PROGRESS ===================== -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===================== NAVIGATION ===================== -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container" aria-label="Primary navigation">
+    <a href="#hero" class="nav-logo">Sugan<span>.</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#Experience" class="nav-link" data-section="Experience">Experience</a></li>
+      <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <a href="assets/resume/Sugan_Resume.pdf" download class="btn btn-ghost nav-resume-btn">Resume</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <canvas id="networkCanvas" class="network-canvas" aria-hidden="true"></canvas>
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1 class="hero-name reveal">Sugansingh Kumaran</h1>
+      <h2 class="hero-role reveal">
+        <span id="typingText"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-status reveal">Open to entry-level AI/ML Developer &amp; Generative AI roles &middot; Chennai, India</p>
+      <div class="hero-actions reveal">
+        <a href="assets/resume/Sugan_Resume.pdf" download class="btn btn-primary">Download Résumé</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/sugansinghks" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.96.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.27 5.7.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/sugansingh-kumaran-998161218" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5ZM.24 8.5h4.5V23H.24V8.5ZM8.5 8.5h4.31v1.98h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.85V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23H8.5V8.5Z"/></svg>
+        </a>
+        <a href="mailto:suganks26094@gmail.com" aria-label="Email" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19.4 2.1-9.4 7.05L2.6 6.1v.02L12 13.5l9.4-7.38V6.1Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image reveal">
+      <div class="hero-image-glow" aria-hidden="true"></div>
+      <div class="hero-image-frame">
+        <img src="assets/images/profile.jpeg" alt="Sugansingh Kumaran K S" id="profileImg"
+             onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg';">
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse"></span>
+    </a>
+  </div>
+</section>
+
+<main class="pipeline">
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section" id="about">
+  <div class="section-container">
+    <h2 class="section-title reveal">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a motivated Artificial Intelligence &amp; Data Science graduate with hands-on experience in machine
+          learning, deep learning, and full-stack development. I enjoy turning data into working products, from
+          training and evaluating models to putting them in front of users with a simple interface.
+        </p>
+
+        <p>
+          I'm seeking an entry-level AI/ML Developer role where I can apply Python, TensorFlow, and MLOps to build
+          intelligent, data-driven solutions that create real-world impact.
+        </p>
+
+        <div class="info-card">
+          <h3>Interested Roles</h3>
+          <ul class="dot-list">
+            <li>AI/ML Developer (entry level)</li>
+            <li>Machine Learning &amp; Deep Learning</li>
+            <li>MLOps &amp; Model Deployment</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-side reveal">
+        <div class="info-card">
+          <h3>Education</h3>
+          <ul class="edu-list">
+            <li>
+              <span class="edu-degree">B.Tech, Artificial Intelligence &amp; Data Science</span>
+              <span class="edu-school">Karpagam College of Engineering, Anna University</span>
+              <span class="edu-meta">2022 – 2026 · CGPA 7.2 / 10</span>
+            </li>
+            <li>
+              <span class="edu-degree">Higher Secondary (12th), State Board</span>
+              <span class="edu-school">Sakthi Metric Higher Secondary School</span>
+              <span class="edu-meta">2021 – 2022 · 72%</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Looking For</h3>
+          <ul class="dot-list">
+            <li>An entry-level AI/ML Developer role</li>
+            <li>Chances to build and deploy real-world ML solutions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="section" id="projects">
+  <div class="section-container">
+    <h2 class="section-title reveal">Featured Projects</h2>
+
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-media">
+          <div class="project-glyph">📷</div>
+        </div>
+        <div class="project-body">
+          <h3>Web-Based AI Object Detection System</h3>
+          <p class="project-desc">A real-time, browser-based object detection app that runs entirely on the client with no server-side processing.</p>
+          <ul class="project-features">
+            <li>Detects 80 object classes from a live webcam feed at up to 60 FPS using ml5.js and COCO-SSD</li>
+            <li>HTML5 video and Canvas overlay bounding boxes, labels, and confidence scores in real time</li>
+            <li>Responsive Materialize CSS interface with toggle controls and adjustable 1–60 FPS processing, tested across 5 browser/device combinations</li>
+          </ul>
+          <div class="tag-list small"><span class="tag">ml5.js</span><span class="tag">COCO-SSD</span><span class="tag">HTML5</span><span class="tag">Materialize CSS</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/sugansinghks/AI-Object-detection" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+  <div class="project-media">
+    <div class="project-glyph">🤖</div>
+  </div>
+
+  <div class="project-body">
+    <h3>FitFusion AI — RAG-Powered Fitness & Nutrition Assistant</h3>
+
+    <p class="project-desc">
+      An intelligent fitness and nutrition assistant powered by
+      Retrieval-Augmented Generation (RAG), combining domain-specific
+      knowledge retrieval, contextual AI conversations, and personalized
+      fitness tools within a unified platform.
+    </p>
+
+    <ul class="project-features">
+      <li>Developed and deployed a RAG-based application using LangChain and GPT-OSS 20B on Groq, achieving ~2.5-second response times after warm-up with real-time streaming</li>
+      <li>Implemented FAISS semantic search with 384-dimensional embeddings, 800-character chunks, 150-character overlap, and Top-4 retrieval</li>
+      <li>Integrated 6 fitness tools and 2 authentication methods (Google OAuth and Argon2-hashed password login), with MongoDB Atlas chat history</li>
+    </ul>
+
+    <div class="tag-list small">
+      <span class="tag">Python</span>
+      <span class="tag">Generative AI</span>
+      <span class="tag">RAG</span>
+      <span class="tag">LangChain</span>
+      <span class="tag">FAISS</span>
+      <span class="tag">Groq</span>
+      <span class="tag">GPT-OSS</span>
+      <span class="tag">MongoDB</span>
+      <span class="tag">Streamlit</span>
+    </div>
+
+    <div class="project-actions">
+      <a href="https://github.com/sugansinghks/FitFusion-AI"
+         target="_blank"
+         rel="noopener"
+         class="btn btn-sm btn-outline">
+        GitHub
+      </a>
+
+      <a href="https://fitfusion-ai-gnhzxod6memtevjkjqvxes.streamlit.app/"
+         target="_blank"
+         rel="noopener"
+         class="btn btn-sm btn-outline">
+        Live Demo ↗
+      </a>
+    </div>
+  </div>
+</article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <div class="project-glyph">⚙️</div>
+        </div>
+        <div class="project-body">
+          <h3>Product Feedback Management System</h3>
+          <p class="project-desc">A Django REST Framework application for managing customer feedback through RESTful APIs, with data validation, filtering, and administrative controls.</p>
+          <ul class="project-features">
+            <li>Designed RESTful API endpoints using ModelViewSet to support CRUD operations on feedback resources</li>
+            <li>Implemented ModelSerializer for JSON serialization, deserialization, and request validation</li>
+            <li>Configured rating-based filtering and queryset ordering for efficient feedback retrieval</li>
+            <li>Integrated Django Admin for centralized record management, search, and filtering</li>
+          </ul>
+          <div class="tag-list small"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">REST API</span><span class="tag">JSON</span><span class="tag">MySQL</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/sugansinghks/product_feedback-Django-REST-Framework" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-media">
+          <div class="project-glyph">🚗</div>
+        </div>
+        <div class="project-body">
+          <h3>MLOps for Predicting Used Car Prices</h3>
+          <p class="project-desc">A deployed machine-learning system that estimates used-car prices from vehicle features in real time.</p>
+          <ul class="project-features">
+            <li>Linear Regression on 7 vehicle features across 301 records, with an 80:20 train-test split</li>
+            <li>Test R² of 85.86% on 61 unseen records, with MAE of 1.14 and RMSE of 1.75</li>
+            <li>Streamlit interface for real-time price estimation using a serialized ML model</li>
+          </ul>
+          <div class="tag-list small"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span><span class="tag">Django REST</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/sugansinghks/MLOPS" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="section" id="skills">
+  <div class="section-container">
+    <h2 class="section-title reveal">Skills &amp; Tools</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Programming</h3>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Object-Oriented Programming (OOP)</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Machine Learning</h3>
+        <div class="tag-list"><span class="tag">Scikit-learn</span><span class="tag">Supervised Learning</span><span class="tag">Unsupervised Learning</span><span class="tag">Model Training</span><span class="tag">Hyperparameter Tuning</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Deep Learning</h3>
+        <div class="tag-list"><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">CNNs</span><span class="tag">Neural Networks</span><span class="tag">Transfer Learning</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Generative AI</h3>
+        <div class="tag-list"><span class="tag">LLMs</span><span class="tag">Prompt Engineering</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">AI APIs</span><span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">Groq</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Deployment &amp; MLOps</h3>
+        <div class="tag-list"><span class="tag">Streamlit</span><span class="tag">Docker</span><span class="tag">Git &amp; GitHub</span><span class="tag">Model Deployment</span><span class="tag">ML Pipelines</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">APIs, Frameworks &amp; Databases</h3>
+        <div class="tag-list"><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">Django REST Framework</span><span class="tag">MongoDB Atlas</span><span class="tag">MySQL</span></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Model Evaluation</h3>
+        <div class="tag-list"><span class="tag">Accuracy</span><span class="tag">Precision</span><span class="tag">Recall</span><span class="tag">F1-score</span><span class="tag">Confusion Matrix</span><span class="tag">Cross-validation</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section class="section" id="Experience">
+  <div class="section-container">
+    <h2 class="section-title reveal">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Aug 2023 – Sep 2023</span>
+          <h3>Data Science Job Simulation</h3>
+          <p class="timeline-org">BRITISH AIRWAYS</p>
+          <ul class="dot-list">
+            <li>Analyzed customer reviews using web scraping and Python to extract actionable insights.</li>
+            <li>Applied exploratory data analysis (EDA) and data preprocessing to booking data.</li>
+            <li>Developed a machine learning classification model to predict customer booking behavior.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+<section class="section" id="certifications">
+  <div class="section-container">
+    <h2 class="section-title reveal">Certifications &amp; Courses</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <h3>Generative AI Skills for Data Science</h3>
+        <p class="timeline-org">IBM</p>
+        <p class="cert-date">Dec 2026</p>
+      </div>
+      <div class="cert-card reveal">
+        <h3>Mastering Generative AI and ChatGPT</h3>
+        <p class="timeline-org">GeeksforGeeks</p>
+        <p class="cert-date">Aug 2025</p>
+      </div>
+      <div class="cert-card reveal">
+        <h3>JavaScript</h3>
+        <p class="timeline-org">NamasteDev</p>
+        <p class="cert-date">Jul 2024</p>
+      </div>
+      <div class="cert-card reveal">
+        <h3>Program Development</h3>
+        <p class="timeline-org">Goldman Sachs</p>
+        <p class="cert-date">Jul 2024</p>
+      </div>
+      <div class="cert-card reveal">
+        <h3>Introduction to MongoDB</h3>
+        <p class="timeline-org">MongoDB</p>
+        <p class="cert-date">Aug 2024</p>
+      </div>
+      <div class="cert-card reveal">
+        <h3>Business Analytics Certification</h3>
+        <p class="timeline-org">Qlik</p>
+        <p class="cert-date">Oct 2024</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+<section class="section" id="achievements">
+  <div class="section-container">
+    <h2 class="section-title reveal">Highlights</h2>
+
+    <div class="achieve-grid">
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">🤖</div>
+        <h3>~2.5 s RAG Response</h3>
+        <p>FitFusion AI answers in about 2.5 seconds after warm-up, using FAISS retrieval and Groq-hosted GPT-OSS 20B.</p>
+      </div>
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">🎯</div>
+        <h3>85.86% Test R²</h3>
+        <p>Used-car price model evaluated on 61 unseen records.</p>
+      </div>
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">⚡</div>
+        <h3>Up to 60 FPS</h3>
+        <p>Real-time object detection running fully in the browser.</p>
+      </div>
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">🎓</div>
+        <h3>6 Certifications</h3>
+        <p>Covering Generative AI, JavaScript, Program Development, MongoDB and business analytics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="section-container">
+    <h2 class="section-title reveal">Let's Build Something</h2>
+    <p class="section-sub reveal">Open to entry-level AI/ML Developer and Generative AI Engineer roles &amp; collaborations.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <span class="contact-label">EMAIL</span>
+          <a href="mailto:suganks26094@gmail.com">suganks26094@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LOCATION</span>
+          <span>Chennai, Tamil Nadu, India</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Elsewhere</span>
+          <div class="contact-social-row">
+            <a href="https://github.com/sugansinghks" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://linkedin.com/in/sugansingh-kumaran-998161218" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://leetcode.com/u/suganks26094" target="_blank" rel="noopener">LeetCode ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+          <span class="form-error" id="subjectError"></span>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit more..." required></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo">Sugan<span>.</span></a>
+      <p>AI/ML Developer · Python · TensorFlow · MLOps, Chennai, India.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Elsewhere</h4>
+      <div class="footer-social-icons">
+        <a href="https://github.com/sugansinghks" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.96.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.27 5.7.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/sugansingh-kumaran-998161218" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5ZM.24 8.5h4.5V23H.24V8.5ZM8.5 8.5h4.31v1.98h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.85V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23H8.5V8.5Z"/></svg>
+        </a>
+        <a href="mailto:suganks26094@gmail.com" aria-label="Email" class="social-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19.4 2.1-9.4 7.05L2.6 6.1v.02L12 13.5l9.4-7.38V6.1Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Sugansingh Kumaran K S. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+</button>
+
+<script src="js/typing.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
